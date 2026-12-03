@@ -261400,5 +261400,23 @@
         "Location": "Soup",
         "Date": "2026-12-02",
         "Time": "06:20:34"
+    },
+    {
+        "Error": "Job cards container not found in the page",
+        "Location": "Soup",
+        "Date": "2026-12-03",
+        "Time": "08:29:40"
+    },
+    {
+        "Error": "Job cards container not found in the page",
+        "Location": "Soup",
+        "Date": "2026-12-03",
+        "Time": "08:29:40"
+    },
+    {
+        "Error": "Job cards container not found in the page",
+        "Location": "Soup",
+        "Date": "2026-12-03",
+        "Time": "08:29:40"
     }
 ]
